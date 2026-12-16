@@ -18,8 +18,18 @@
 
 <br/><br/>
 
-<!-- CHARACTER SHEET -->
-<img src="./assets/character-sheet.svg" alt="Samuel Rosengarten RPG Character Sheet" width="100%" />
+<!-- LIVE AUTO-UPDATING CHARACTER SHEET -->
+<img src="./assets/character-sheet.svg" alt="Samuel Rosengarten Live RPG Character Sheet" width="100%" />
+
+<br/><br/>
+
+<!-- LIVE 26-WEEK DUNGEON EMBER HEATMAP -->
+<img src="./assets/ember-heatmap.svg" alt="Samuel Rosengarten 26-Week Forge Heatmap" width="100%" />
+
+<br/><br/>
+
+<!-- LIVE RPG ADVENTURE / COMMIT LOG -->
+<img src="./assets/adventure-log.svg" alt="Samuel Rosengarten Live Adventure Log" width="100%" />
 
 </div>
 
@@ -100,7 +110,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/LOCAL--FIRST_AI-131926?style=flat-square&logoColor=f0c75e&border_color=c9a227" alt="Local-First AI" />
+<img src="https://img.shields.io/badge/LOCAL--FIRST_AI-131926?style=flat-square&logoColor=f0c75e" alt="Local-First AI" />
 <img src="https://img.shields.io/badge/OFFLINE--FIRST_ARCHITECTURE-131926?style=flat-square" alt="Offline-First" />
 <img src="https://img.shields.io/badge/iOS_%2F_macOS_%2F_visionOS-131926?style=flat-square" alt="Apple Platforms" />
 <img src="https://img.shields.io/badge/ACCESSIBILITY_(WCAG_%2F_VOICEOVER)-131926?style=flat-square" alt="Accessibility" />
