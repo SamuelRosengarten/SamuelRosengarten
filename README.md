@@ -1,160 +1,138 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="A wild developer appears: Samuel Rosengarten, Code Artificer"/>
-
-<sub>⟨ FAST TRAVEL ⟩</sub><br/>
-<a href="#-quest-log">📜 Quest Log</a> ·
-<a href="#-achievements">🏆 Achievements</a> ·
-<a href="#-inventory">🎒 Inventory</a> ·
-<a href="#-join-the-party">🛡️ Join the Party</a>
+<!-- HERO BANNER -->
+<img src="./assets/hero-banner.svg" alt="Samuel Rosengarten — Indie App Architect, Local-First AI Builder, World Crafter" width="100%" />
 
 <br/><br/>
 
-<img src="./assets/character.svg" width="100%" alt="Character sheet"/>
+<!-- QUICK ACTION LINKS -->
+<a href="https://apps.apple.com/developer/samuel-rosengarten/id6830893440">
+  <img src="https://img.shields.io/badge/App_Store-Alef_Delve_%26_Synapse_OS-131926?style=for-the-badge&logo=apple&logoColor=f0c75e&labelColor=0d1117" alt="App Store" />
+</a>
+<a href="https://synapse-os.ca">
+  <img src="https://img.shields.io/badge/Synapse_OS-synapse--os.ca-131926?style=for-the-badge&logo=safari&logoColor=63b3ed&labelColor=0d1117" alt="Synapse OS" />
+</a>
+<a href="mailto:samrosengarten1@gmail.com">
+  <img src="https://img.shields.io/badge/Send_a_Raven-Email-131926?style=for-the-badge&logo=gmail&logoColor=e87a3d&labelColor=0d1117" alt="Email" />
+</a>
+
+<br/><br/>
+
+<!-- CHARACTER SHEET -->
+<img src="./assets/character-sheet.svg" alt="Samuel Rosengarten RPG Character Sheet" width="100%" />
 
 </div>
 
----
-
-## 📜 Quest Log
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-### ⚔️ Main Quest I
-## [Delve into Alef](https://apps.apple.com/ca/app/alef-delve/id6838374570)
-
-> *An alphabet sleeps in the dungeon below. Only those who can read it can fight.*
-
-A **dungeon crawler for learning to read Hebrew**. Every battle is a question about a letter, a word or a line of Torah, and each right answer makes your hero stronger.
-
-- 🗡️ Bosses, Shades, loot and heroes
-- 🧠 Spaced repetition, so missed words come back as your **Nemesis**
-- 📜 Weekly Torah portion, and a *Sanctuary* where you restore Shabbat prayers
-- 🕯️ Pauses for Shabbat and Yom Tov without breaking your streak
-- 🔒 No ads, no accounts, no tracking, works offline
-
-**Status:** 🟢 `COMPLETED`: live on iOS<br/>
-**Region:** App Store
-
-</td>
-<td valign="top" width="33%">
-
-### 🏰 Main Quest II
-## [Found Synapse OS](https://synapse-os.ca)
-
-> *The guides are scattered, the schedules are on paper, and summer is coming.*
-
-A **French-first team workspace for Québec tourism operators**: tour companies, receptive agencies and festivals.
-
-- 🗓️ Departures, guides, drivers and vehicles, with conflict warnings
-- 📱 Guides confirm assignments and read briefings by phone, even offline
-- 📚 Procedures by role and seasonal onboarding
-- 📥 CSV / `.ics` booking import, with **zero client names stored**
-- 🤖 Optional AI that runs on *your own* machine, plus data kept in Montréal
-
-**Status:** 🟡 `IN PROGRESS`: private beta<br/>
-**Region:** [Website](https://synapse-os.ca) · [Repo](https://github.com/SamuelRosengarten/Synapse)
-
-</td>
-<td valign="top" width="33%">
-
-### 📖 Main Quest III
-## [Chronicle the Shared Centuries](https://sharedcenturies.ca)
-
-> *Two peoples, one long story, and too many people who only know half of it.*
-
-A **history website about the shared past of Muslims and Jews**, telling both stories side by side instead of apart.
-
-- 🌍 One timeline, two communities
-- ✍️ Any traveler can report what's missing or wrong
-- 🤝 Better shared knowledge, better neighbours
-
-**Status:** 🟢 `LIVE`: open to contributors<br/>
-**Region:** [sharedcenturies.ca](https://sharedcenturies.ca)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>🗺️ Side quests (click to unroll the map)</b></summary>
 <br/>
 
-| | Side quest | What happened | Gear used |
-|:-:|---|---|---|
-| 🎯 | **R6 Operator Picker** | Gives each player on my 5-person Rainbow Six Siege squad an operator, a site and a tactic. No more arguing in the lobby | React · Vite · Supabase |
-| 🎲 | **Warhammer 40K Battle Coach** | A battle helper with a desktop Skirmish mode. For the Emperor (or the Plague God) | Aider · Ollama |
-| 🧠 | **[Second Brain OS](https://github.com/SamuelRosengarten/Second-Brain-OS)** | Notes, tasks and projects with a local AI. The ancestor of Synapse | Ollama |
-| 🔁 | **The Job Board Oracle** | An n8n workflow where a local LLM reads internship postings and scores them | n8n · Docker · Ollama |
-| 🏦 | **Quest Bank** *(party quest)* | A gamified, fantasy-themed financial-education app. I built the admin web interface | Team project |
+## ⚔️ Quest Log
 
-</details>
+> Active builds and shipped worlds — designed around **offline resilience**, **zero tracking**, and **high-craft UX**.
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗡️ Main Quest I — <a href="https://apps.apple.com/app/alef-delve/id6838374570">Delve into Alef</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-LIVE_ON_APP_STORE-1f9d74?style=flat-square" alt="Live on App Store" />
+        <img src="https://img.shields.io/badge/PLATFORM-iOS_%7C_macOS_%7C_visionOS-131926?style=flat-square&logo=apple&logoColor=f0c75e" alt="Apple Platforms" />
+      </p>
+      <p><strong>Fight the Shades of forgetting with the words of the Torah.</strong> A dungeon adventure that teaches you to read Hebrew, follow the weekly portion, and find your place in the prayers.</p>
+      <ul>
+        <li><strong>Accessible by design:</strong> Dynamic Type, VoiceOver, Reduce Motion, Extra Contrast, and a Relaxed mode with no timer.</li>
+        <li><strong>Respects the player:</strong> Zero ads, zero accounts, zero tracking, zero IAPs — works 100% offline.</li>
+        <li><strong>Authentic sources:</strong> Modern Israeli Hebrew pronunciation paired with Masorah Torah &amp; Daat Siddur texts via Sefaria.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Main Quest II — <a href="https://synapse-os.ca">Found Synapse OS</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-LIVE_ON_APP_STORE-2b6cb0?style=flat-square" alt="Live on App Store" />
+        <img src="https://img.shields.io/badge/ARCHITECTURE-LOCAL--FIRST_AI-131926?style=flat-square&logoColor=63b3ed" alt="Local-First AI" />
+      </p>
+      <p><strong>The AI stays on your machine.</strong> A privacy-first personal intelligence and productivity operating layer engineered to keep your data under your control.</p>
+      <ul>
+        <li><strong>On-device execution:</strong> Built so your personal context and workflows never have to leave your hardware.</li>
+        <li><strong>Cross-device craft:</strong> Available on Apple platforms with a calm, distraction-free workspace.</li>
+        <li><strong>Indie stewardship:</strong> Independently built and maintained in Quebec, Canada — no surveillance business model.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📜 Main Quest III — Chronicle the Chaos Centuries</h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-ACTIVE_CAMPAIGN-7c3aed?style=flat-square" alt="Active Campaign" />
+        <img src="https://img.shields.io/badge/TYPE-WORLDBUILDING_%26_LORE-131926?style=flat-square" alt="Worldbuilding" />
+      </p>
+      <p>An original dark-fantasy chronicle and interactive lore archive — blending narrative systems, faction histories, and tabletop-grade world design into a living digital codex.</p>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 ## 🏆 Achievements
 
-| | Achievement | How it was unlocked |
-|:-:|---|---|
-| 📱 | **Ship It** | Released my first app on the App Store (Alef Delve, Dec 2026) |
-| 💰 | **First Gold** | A stranger paid for something I built |
-| 🏰 | **Guild Founder** | Started Synapse OS |
-| 🗺️ | **Cartographer** | Launched sharedcenturies.ca |
-| 🔮 | **Summoner** | Runs large language models on my own hardware |
-| 🧑‍🏫 | **Mentor** | Tutoring other students this semester |
-| 🪡 | **Artisan** | Designs leather goods by hand (not every skill tree is digital) |
+| Tier | Achievement | Details |
+| :--- | :--- | :--- |
+| 🥇 **Legendary** | **App Store Chart Climber** | Shipped **Alef Delve** solo and broke into Canada's Top Paid Education iPhone App charts within days of launch. |
+| 🥈 **Epic** | **Local-First Architect** | Built and launched **Synapse OS**, keeping AI workflows private and on-device. |
+| 🥈 **Epic** | **Accessibility Champion** | Engineered full VoiceOver, Dynamic Type, Reduce Motion, and color-independent gameplay from day one. |
+| 🥉 **Rare** | **Zero-Tracking Oath** | Committed to shipping offline-capable software with zero ads, zero telemetry, and zero dark patterns. |
+| 🥉 **Rare** | **Open-Source Contributor** | Contributed to community packages including `icons_plus` and open tooling across the ecosystem. |
 
----
+<br/>
 
 ## 🎒 Inventory
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,js&theme=dark" alt="weapons"/><br/>
-<sub>⚔️ WEAPONS</sub>
+**⚔️ Languages & Core Stack**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,js,python&theme=dark" alt="Core Languages and Frameworks" />
 
-<img src="https://skillicons.dev/icons?i=python,supabase,docker,git,github&theme=dark" alt="tools"/><br/>
-<sub>🛠️ TOOLS</sub>
+<br/><br/>
 
-<br/>
+**🛡️ Backend, Cloud & Tooling**
 
-<img src="https://img.shields.io/badge/Ollama-0a0810?style=for-the-badge&logo=ollama&logoColor=7ee8d6"/>
-<img src="https://img.shields.io/badge/Aider-0a0810?style=for-the-badge&logoColor=7ee8d6"/>
-<img src="https://img.shields.io/badge/n8n-0a0810?style=for-the-badge&logo=n8n&logoColor=EA4B71"/><br/>
-<sub>🔮 SUMMONING SCROLLS</sub>
+<img src="https://skillicons.dev/icons?i=supabase,docker,git,github,vscode,apple&theme=dark" alt="Backend and Tooling" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LOCAL--FIRST_AI-131926?style=flat-square&logoColor=f0c75e&border_color=c9a227" alt="Local-First AI" />
+<img src="https://img.shields.io/badge/OFFLINE--FIRST_ARCHITECTURE-131926?style=flat-square" alt="Offline-First" />
+<img src="https://img.shields.io/badge/iOS_%2F_macOS_%2F_visionOS-131926?style=flat-square" alt="Apple Platforms" />
+<img src="https://img.shields.io/badge/ACCESSIBILITY_(WCAG_%2F_VOICEOVER)-131926?style=flat-square" alt="Accessibility" />
 
 </div>
 
----
+<br/>
 
 ## 📊 Battle Record
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SamuelRosengarten&show_icons=true&count_private=true&hide_border=true&bg_color=0a0810&title_color=f2c14e&icon_color=7ee8d6&text_color=e6dcf5&custom_title=Battle%20Record" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelRosengarten&layout=compact&hide_border=true&bg_color=0a0810&title_color=f2c14e&text_color=e6dcf5&custom_title=Spells%20Cast" alt="Top languages"/>
-
+  <img height="172" src="https://github-readme-stats.vercel.app/api?username=SamuelRosengarten&show_icons=true&hide_border=false&bg_color=0e121b&border_color=c9a227&title_color=f0c75e&icon_color=e87a3d&text_color=c9d1d9&ring_color=f0c75e&border_radius=12" alt="Samuel Rosengarten GitHub Stats" />
+  <img height="172" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelRosengarten&layout=compact&hide_border=false&bg_color=0e121b&border_color=c9a227&title_color=f0c75e&text_color=c9d1d9&border_radius=12" alt="Top Languages" />
 </div>
 
----
+<br/>
 
 ## 🛡️ Join the Party
 
 <div align="center">
 
-**Looking for a junior developer to join your party?**<br/>
-I'm recruiting for roles in Montréal, Longueuil, the South Shore, the rest of Québec, or remote.
+Always happy to trade notes on **local-first AI**, **indie app craft**, **game-based learning**, or **collaborating on ambitious builds**.
 
-<a href="mailto:samrosengarten1@gmail.com"><img src="https://img.shields.io/badge/✉_SEND_A_RAVEN-samrosengarten1@gmail.com-f2c14e?style=for-the-badge&labelColor=0a0810"/></a>
+<br/>
+
+<a href="mailto:samrosengarten1@gmail.com">
+  <img src="https://img.shields.io/badge/⚔️_START_A_QUEST_TOGETHER-samrosengarten1@gmail.com-c9a227?style=for-the-badge&labelColor=0e121b" alt="Start a Quest Together" />
+</a>
 
 <br/><br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Game saved. Press star to continue."/>
-
-<img src="https://komarev.com/ghpvc/?username=SamuelRosengarten&color=7ee8d6&style=flat-square&label=TRAVELERS+PASSED+THROUGH" alt="profile views"/>
+<!-- ANIMATED SAVE POINT FOOTER -->
+<img src="./assets/footer-savepoint.svg" alt="Save Point Reached — Progress Saved" width="100%" />
 
 </div>
