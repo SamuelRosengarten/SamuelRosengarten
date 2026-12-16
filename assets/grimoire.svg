@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 268" width="860" height="268" role="img" aria-label="The Artificer&#x27;s Grimoire: Sovereign and Local-First Systems Architecture across UI, Rust/SQLite core, local AI, and clean sync">
+  
+  <defs>
+    <linearGradient id="gr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="55%" stop-color="#0d121c"/>
+      <stop offset="100%" stop-color="#131a28"/>
+    </linearGradient>
+    <linearGradient id="gr-bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b6914"/>
+      <stop offset="50%" stop-color="#f0c75e"/>
+      <stop offset="100%" stop-color="#6e5214"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="266" rx="14" fill="url(#gr-bg)" stroke="url(#gr-bd)" stroke-width="1.7"/>
+  <rect x="8" y="8" width="844" height="252" rx="10" fill="none" stroke="#c9a227" stroke-width="0.6" stroke-opacity="0.32"/>
+  <g stroke="#f0c75e" stroke-width="1.4" fill="none" opacity="0.82">
+    <path d="M 15 29 L 15 15 L 29 15"/>
+    <path d="M 845 29 L 845 15 L 831 15"/>
+    <path d="M 15 239 L 15 253 L 29 253"/>
+    <path d="M 845 239 L 845 253 L 831 253"/>
+  </g>
+  <g fill="#f0c75e" opacity="0.75">
+    <polygon points="21,21 23.5,18.5 26,21 23.5,23.5"/>
+    <polygon points="834,21 836.5,18.5 839,21 836.5,23.5"/>
+    <polygon points="21,247 23.5,244.5 26,247 23.5,249.5"/>
+    <polygon points="834,247 836.5,244.5 839,247 836.5,249.5"/>
+  </g>
+  <defs>
+    <pattern id="bp-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b263b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect x="9" y="9" width="842" height="250" rx="10" fill="url(#bp-grid)"/>
+  
+  <g transform="translate(28,24)">
+    
+    <polygon points="6,1 12,7 6,13 0,7" fill="#63b3ed"/>
+    <text x="20" y="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2.2" fill="#f0c75e">THE ARTIFICER&#x27;S GRIMOIRE · LOCAL-FIRST ARCHITECTURE</text>
+    <text x="804" y="11.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5b6472">HOW MY SOFTWARE IS ENGINEERED</text>
+    <line x1="0" y1="21" x2="804" y2="21" stroke="#c9a227" stroke-width="0.8" stroke-opacity="0.35"/>
+  </g>
+  
+  <line x1="206" y1="142" x2="234" y2="142" stroke="#27344d" stroke-width="2"/>
+  <line x1="206" y1="142" x2="234" y2="142" stroke="#63b3ed" stroke-width="1.3" stroke-dasharray="3 3"/>
+  <circle r="3.2" fill="#fff0b8">
+    <animateMotion dur="1.6s" repeatCount="indefinite" path="M206,142 L234,142"/>
+  </circle>
+  <line x1="422" y1="142" x2="450" y2="142" stroke="#27344d" stroke-width="2"/>
+  <line x1="422" y1="142" x2="450" y2="142" stroke="#f0c75e" stroke-width="1.3" stroke-dasharray="3 3"/>
+  <circle r="3.2" fill="#fff0b8">
+    <animateMotion dur="1.9s" repeatCount="indefinite" path="M422,142 L450,142"/>
+  </circle>
+  <line x1="626" y1="142" x2="654" y2="142" stroke="#27344d" stroke-width="2"/>
+  <line x1="626" y1="142" x2="654" y2="142" stroke="#2ecc71" stroke-width="1.3" stroke-dasharray="3 3"/>
+  <circle r="3.2" fill="#fff0b8">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M626,142 L654,142"/>
+  </circle>
+  
+  <g transform="translate(30,66)">
+    <rect width="176" height="152" rx="10" fill="#090d16" fill-opacity="0.92" stroke="#63b3ed" stroke-width="1.2" stroke-opacity="0.55"/>
+    <rect x="0" y="0" width="176" height="24" rx="10" fill="#63b3ed" fill-opacity="0.1"/>
+    <text x="12" y="16" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#63b3ed">01 · INTERFACE</text>
+    <text x="12" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#fff5db">Native-Feel UI</text>
+    <text x="12" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#c9a227">Flutter · React · Tauri</text>
+    <line x1="12" y1="76" x2="164" y2="76" stroke="#63b3ed" stroke-opacity="0.22"/>
+    <circle cx="14" cy="100" r="2" fill="#63b3ed"/><text x="23" y="103.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">VoiceOver &amp; Dynamic Type</text><circle cx="14" cy="118" r="2" fill="#63b3ed"/><text x="23" y="121.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Bilingual FR / EN craft</text><circle cx="14" cy="136" r="2" fill="#63b3ed"/><text x="23" y="139.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Zero-flash 60fps views</text>
+  </g>
+  <g transform="translate(234,66)">
+    <rect width="188" height="152" rx="10" fill="#090d16" fill-opacity="0.92" stroke="#f0c75e" stroke-width="1.2" stroke-opacity="0.55"/>
+    <rect x="0" y="0" width="188" height="24" rx="10" fill="#f0c75e" fill-opacity="0.1"/>
+    <text x="12" y="16" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#f0c75e">02 · SOVEREIGN CORE</text>
+    <text x="12" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#fff5db">On-Device Engine</text>
+    <text x="12" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#c9a227">Rust · SQLite FTS5 · Files</text>
+    <line x1="12" y1="76" x2="176" y2="76" stroke="#f0c75e" stroke-opacity="0.22"/>
+    <circle cx="14" cy="100" r="2" fill="#f0c75e"/><text x="23" y="103.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Runs with 0 cell signal</text><circle cx="14" cy="118" r="2" fill="#f0c75e"/><text x="23" y="121.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Instant local SQL &amp; cache</text><circle cx="14" cy="136" r="2" fill="#f0c75e"/><text x="23" y="139.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">User owns plain files</text>
+  </g>
+  <g transform="translate(450,66)">
+    <rect width="176" height="152" rx="10" fill="#090d16" fill-opacity="0.92" stroke="#b47cff" stroke-width="1.2" stroke-opacity="0.55"/>
+    <rect x="0" y="0" width="176" height="24" rx="10" fill="#b47cff" fill-opacity="0.1"/>
+    <text x="12" y="16" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#b47cff">03 · LOCAL BRAIN</text>
+    <text x="12" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#fff5db">Local Intelligence</text>
+    <text x="12" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#c9a227">Ollama · Spaced Repetition</text>
+    <line x1="12" y1="76" x2="164" y2="76" stroke="#b47cff" stroke-opacity="0.22"/>
+    <circle cx="14" cy="100" r="2" fill="#b47cff"/><text x="23" y="103.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">On-device embeddings</text><circle cx="14" cy="118" r="2" fill="#b47cff"/><text x="23" y="121.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Adaptive Nemesis loop</text><circle cx="14" cy="136" r="2" fill="#b47cff"/><text x="23" y="139.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Opt-in AI — never forced</text>
+  </g>
+  <g transform="translate(654,66)">
+    <rect width="176" height="152" rx="10" fill="#090d16" fill-opacity="0.92" stroke="#2ecc71" stroke-width="1.2" stroke-opacity="0.55"/>
+    <rect x="0" y="0" width="176" height="24" rx="10" fill="#2ecc71" fill-opacity="0.1"/>
+    <text x="12" y="16" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="1.2" fill="#2ecc71">04 · VERIFIED SYNC</text>
+    <text x="12" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#fff5db">Clean Boundaries</text>
+    <text x="12" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#c9a227">Supabase · Official APIs</text>
+    <line x1="12" y1="76" x2="164" y2="76" stroke="#2ecc71" stroke-opacity="0.22"/>
+    <circle cx="14" cy="100" r="2" fill="#2ecc71"/><text x="23" y="103.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Montreal data residency</text><circle cx="14" cy="118" r="2" fill="#2ecc71"/><text x="23" y="121.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">Riot LCU official local WS</text><circle cx="14" cy="136" r="2" fill="#2ecc71"/><text x="23" y="139.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#d8dee9">0 ads, trackers or PII</text>
+  </g>
+
+  <!-- Bottom Engineering Oath Strip -->
+  <rect x="30" y="229" width="800" height="24" rx="6" fill="#080b12" stroke="#202a3d" stroke-width="0.9"/>
+  <text x="430" y="244.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#8b949e">
+    <tspan fill="#f0c75e" font-weight="700">SOVEREIGN OATH:</tspan>
+    <tspan fill="#7ee2a8"> ✓</tspan> Offline-Capable
+    <tspan fill="#7ee2a8">  ✓</tspan> Accessible by Design
+    <tspan fill="#7ee2a8">  ✓</tspan> Official &amp; Safe APIs
+    <tspan fill="#7ee2a8">  ✓</tspan> Zero Ad-Tech or Dark Patterns
+  </text>
+</svg>

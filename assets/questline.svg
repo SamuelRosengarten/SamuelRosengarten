@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 272" width="860" height="272" role="img" aria-label="Questline campaign map from September 2026 to March 2027 Software Developer Internship">
+  
+  <defs>
+    <linearGradient id="ql-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="55%" stop-color="#0d121c"/>
+      <stop offset="100%" stop-color="#131a28"/>
+    </linearGradient>
+    <linearGradient id="ql-bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b6914"/>
+      <stop offset="50%" stop-color="#f0c75e"/>
+      <stop offset="100%" stop-color="#6e5214"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="270" rx="14" fill="url(#ql-bg)" stroke="url(#ql-bd)" stroke-width="1.7"/>
+  <rect x="8" y="8" width="844" height="256" rx="10" fill="none" stroke="#c9a227" stroke-width="0.6" stroke-opacity="0.32"/>
+  <g stroke="#f0c75e" stroke-width="1.4" fill="none" opacity="0.82">
+    <path d="M 15 29 L 15 15 L 29 15"/>
+    <path d="M 845 29 L 845 15 L 831 15"/>
+    <path d="M 15 243 L 15 257 L 29 257"/>
+    <path d="M 845 243 L 845 257 L 831 257"/>
+  </g>
+  <g fill="#f0c75e" opacity="0.75">
+    <polygon points="21,21 23.5,18.5 26,21 23.5,23.5"/>
+    <polygon points="834,21 836.5,18.5 839,21 836.5,23.5"/>
+    <polygon points="21,251 23.5,248.5 26,251 23.5,253.5"/>
+    <polygon points="834,251 836.5,248.5 839,251 836.5,253.5"/>
+  </g>
+  <style>
+    @keyframes flow { to { stroke-dashoffset: -28 } }
+    @keyframes beacon { 0%,100% { transform: scale(.88); opacity:.9 } 50% { transform: scale(1.25); opacity:.25 } }
+    @keyframes shine { 0%,100% { opacity:1 } 50% { opacity:.45 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .flow { stroke-dasharray: 3 11; animation: flow 1.2s linear infinite }
+      .beacon { transform-box: fill-box; transform-origin: center; animation: beacon 2.4s ease-in-out infinite }
+      .shine { animation: shine 2.2s ease-in-out infinite }
+    }
+  </style>
+
+  <!-- Subtle Cartographic Contour Rings & Compass Watermark -->
+  <g stroke="#1c2538" fill="none" stroke-width="0.7" opacity="0.55">
+    <ellipse cx="260" cy="165" rx="180" ry="70"/>
+    <ellipse cx="260" cy="165" rx="120" ry="44"/>
+    <ellipse cx="640" cy="150" rx="160" ry="68"/>
+  </g>
+
+  
+  <g transform="translate(28,24)">
+    
+    <polygon points="6,1 12,7 6,13 0,7" fill="#4fd1a5"/>
+    <text x="20" y="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2.2" fill="#f0c75e">CAMPAIGN MAP · QUESTLINE</text>
+    <text x="804" y="11.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5b6472">SEP 2026 → MAR 2027 INTERNSHIP</text>
+    <line x1="0" y1="21" x2="804" y2="21" stroke="#c9a227" stroke-width="0.8" stroke-opacity="0.35"/>
+  </g>
+
+  <path d="M 82 152 C 152 152, 152 176, 221 176 C 291 176, 291 152, 360 152 C 430 152, 430 176, 500 176 C 569 176, 569 152, 639 152 C 708 152, 708 176, 778 176" fill="none" stroke="#1c2436" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 82 152 C 152 152, 152 176, 221 176 C 291 176, 291 152, 360 152 C 430 152, 430 176, 500 176 C 569 176, 569 152, 639 152 C 708 152, 708 176, 778 176" fill="none" stroke="#c9a227" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M 82 152 C 152 152, 152 176, 221 176 C 291 176, 291 152, 360 152 C 430 152, 430 176, 500 176 C 569 176, 569 152, 639 152 C 708 152, 708 176, 778 176" fill="none" stroke="#fff0b8" stroke-width="2" stroke-linecap="round" class="flow" stroke-opacity="0.75"/>
+
+  <!-- Traveling Adventurer Wisp -->
+  <circle r="4.5" fill="#fff3bf" opacity="0.95">
+    <animateMotion dur="7.5s" repeatCount="indefinite" path="M 82 152 C 152 152, 152 176, 221 176 C 291 176, 291 152, 360 152 C 430 152, 430 176, 500 176 C 569 176, 569 152, 639 152 C 708 152, 708 176, 778 176"/>
+  </circle>
+  <circle r="9" fill="#f0c75e" opacity="0.28">
+    <animateMotion dur="7.5s" repeatCount="indefinite" path="M 82 152 C 152 152, 152 176, 221 176 C 291 176, 291 152, 360 152 C 430 152, 430 176, 500 176 C 569 176, 569 152, 639 152 C 708 152, 708 176, 778 176"/>
+  </circle>
+
+  
+  <g><circle cx="82" cy="152" r="15.5" fill="#8b949e" fill-opacity="0.14"/><polygon points="82,143.5 90,152 82,160.5 74,152" fill="#0b0f17" stroke="#8b949e" stroke-width="1.8"/><polygon points="82,147.5 86,152 82,156.5 78,152" fill="#8b949e" class=""/>
+    <text x="82" y="90" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1.4" fill="#8b949e">SEP 2026</text>
+    <text x="82" y="105" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#e6edf3">Entered the Forge</text>
+    <text x="82" y="119" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#8b949e">Portfolio · Code Coach</text>
+  </g>
+  <g><circle cx="221" cy="176" r="15.5" fill="#b47cff" fill-opacity="0.14"/><polygon points="221,167.5 230,176 221,184.5 213,176" fill="#0b0f17" stroke="#b47cff" stroke-width="1.8"/><polygon points="221,171.5 226,176 221,180.5 217,176" fill="#b47cff" class=""/>
+    <text x="221" y="214" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1.4" fill="#b47cff">OCT 2026</text>
+    <text x="221" y="229" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#e6edf3">R6 Tactical Command</text>
+    <text x="221" y="243" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#8b949e">React · Supabase</text>
+  </g>
+  <g><circle cx="360" cy="152" r="15.5" fill="#b47cff" fill-opacity="0.14"/><polygon points="360,143.5 369,152 360,160.5 352,152" fill="#0b0f17" stroke="#b47cff" stroke-width="1.8"/><polygon points="360,147.5 365,152 360,156.5 356,152" fill="#b47cff" class=""/>
+    <text x="360" y="90" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1.4" fill="#b47cff">OCT 2026</text>
+    <text x="360" y="105" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#e6edf3">Rift Advisor</text>
+    <text x="360" y="119" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#8b949e">Rust · Tauri 2</text>
+  </g>
+  <g><circle cx="500" cy="176" r="17.5" fill="#ff9f43" fill-opacity="0.14"/><polygon points="500,165.5 510,176 500,186.5 489,176" fill="#0b0f17" stroke="#ff9f43" stroke-width="1.8"/><polygon points="500,169.5 506,176 500,182.5 493,176" fill="#ff9f43" class="shine"/>
+    <text x="500" y="214" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1.4" fill="#ff9f43">NOV 2026</text>
+    <text x="500" y="229" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#e6edf3">Alef Delve Ships</text>
+    <text x="500" y="243" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#8b949e">Live on App Store</text>
+  </g>
+  <g><circle cx="639" cy="152" r="17.5" fill="#ff9f43" fill-opacity="0.14"/><polygon points="639,141.5 649,152 639,162.5 628,152" fill="#0b0f17" stroke="#ff9f43" stroke-width="1.8"/><polygon points="639,145.5 645,152 639,158.5 632,152" fill="#ff9f43" class="shine"/>
+    <text x="639" y="90" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1.4" fill="#ff9f43">DEC 2026</text>
+    <text x="639" y="105" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#e6edf3">Synapse OS Beta</text>
+    <text x="639" y="119" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#8b949e">Founder · Quebec</text>
+  </g>
+  <g>
+    <g>
+      <circle cx="778" cy="176" r="27" fill="#2ecc71" fill-opacity="0.14" class="beacon"/>
+      <path d="M 765 190 L 765 172 Q 765 158 778 158 Q 791 158 791 172 L 791 190 Z" fill="#091310" stroke="#2ecc71" stroke-width="1.8"/>
+      <circle cx="784" cy="178" r="1.8" fill="#2ecc71"/>
+      <line x1="778" y1="158" x2="778" y2="190" stroke="#2ecc71" stroke-opacity="0.45"/>
+    </g>
+    <text x="778" y="214" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1.4" fill="#2ecc71">MAR 2027</text>
+    <text x="778" y="229" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#7ee2a8">Next Quest</text>
+    <text x="778" y="243" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#8b949e">Software Dev Intern</text>
+  </g>
+</svg>

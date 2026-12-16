@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-label="Samuel Rosengarten — Full-Stack &amp; Local-First Systems Engineer, Founder of Synapse OS, Creator of Alef Delve, seeking March 2027 Software Developer Internship">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06080d"/>
+      <stop offset="52%" stop-color="#101726"/>
+      <stop offset="100%" stop-color="#070a10"/>
+    </linearGradient>
+    <radialGradient id="torch" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffaa33" stop-opacity="0.46"/>
+      <stop offset="42%" stop-color="#e86a17" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e86a17" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="keystone-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd88a" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#ffd88a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6d1"/>
+      <stop offset="45%" stop-color="#eec45e"/>
+      <stop offset="100%" stop-color="#9e7019"/>
+    </linearGradient>
+    <linearGradient id="tempered" gradientUnits="userSpaceOnUse" x1="215" y1="144" x2="645" y2="144">
+      <stop offset="0%" stop-color="#f0c75e" stop-opacity="0.2"/>
+      <stop offset="35%" stop-color="#f0c75e"/>
+      <stop offset="65%" stop-color="#e87a3d"/>
+      <stop offset="100%" stop-color="#63b3ed" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b6914"/>
+      <stop offset="50%" stop-color="#f0c75e"/>
+      <stop offset="100%" stop-color="#7c5d18"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#c92a2a"/>
+      <stop offset="45%" stop-color="#e8590c"/>
+      <stop offset="85%" stop-color="#f59f00"/>
+      <stop offset="100%" stop-color="#fff3bf"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="title-clip">
+      <text x="430" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" letter-spacing="4.2">SAMUEL · ROSENGARTEN</text>
+    </clipPath>
+    <pattern id="brick" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H64 M0 16 H64 M0 0 V16 M32 16 V32 M64 0 V16" stroke="#1b2233" stroke-width="1" opacity="0.55"/>
+      <rect x="2" y="2" width="28" height="12" rx="1" fill="#141b29" opacity="0.32"/>
+      <rect x="34" y="18" width="28" height="12" rx="1" fill="#141b29" opacity="0.25"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="45%" r="66%">
+      <stop offset="42%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#04060a" stop-opacity="0.78"/>
+    </radialGradient>
+    <filter id="glow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4.5" flood-color="#d49b27" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes flicker {
+      0%,100% { transform: scale(1,1); opacity:.96 }
+      25% { transform: scale(.93,1.09); opacity:1 }
+      50% { transform: scale(1.05,.92); opacity:.9 }
+      75% { transform: scale(.96,1.06); opacity:.98 }
+    }
+    @keyframes halo {
+      0%,100% { opacity:.78; transform: scale(1) }
+      50% { opacity:1; transform: scale(1.09) }
+    }
+    @keyframes rise {
+      0% { transform: translateY(0); opacity:0 }
+      20% { opacity:.92 }
+      100% { transform: translateY(-56px); opacity:0 }
+    }
+    @keyframes tl0Anim {
+      0%, 28% { opacity: 1; transform: translateY(0) }
+      33%, 95% { opacity: 0; transform: translateY(-5px) }
+      100% { opacity: 1; transform: translateY(0) }
+    }
+    @keyframes tl1Anim {
+      0%, 28% { opacity: 0; transform: translateY(5px) }
+      33%, 61% { opacity: 1; transform: translateY(0) }
+      66%, 100% { opacity: 0; transform: translateY(-5px) }
+    }
+    @keyframes tl2Anim {
+      0%, 61% { opacity: 0; transform: translateY(5px) }
+      66%, 95% { opacity: 1; transform: translateY(0) }
+      100% { opacity: 0; transform: translateY(-5px) }
+    }
+    @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+    @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:.35 } }
+    @keyframes runeGlow { 0%,100% { opacity:.45 } 50% { opacity:1 } }
+    @keyframes sweep { 0% { transform: translateX(-260px) } 55%,100% { transform: translateX(920px) } }
+    @keyframes spinSlow { to { transform: rotate(360deg) } }
+    @keyframes spinRev { to { transform: rotate(-360deg) } }
+    .fl1 { animation: flicker 1.55s ease-in-out infinite }
+    .fl2 { animation: flicker 1.8s ease-in-out infinite .35s }
+    .halo { animation: halo 2.6s ease-in-out infinite }
+    .em { animation: rise 3.1s linear infinite }
+    .tl0 { opacity: 1 }
+    .tl1, .tl2 { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .tl0 { animation: tl0Anim 12s ease-in-out infinite }
+      .tl1 { animation: tl1Anim 12s ease-in-out infinite }
+      .tl2 { animation: tl2Anim 12s ease-in-out infinite }
+      .astro1 { transform-origin: 430px 145px; animation: spinSlow 64s linear infinite }
+      .astro2 { transform-origin: 430px 145px; animation: spinRev 44s linear infinite }
+      .sweep { animation: sweep 6.5s ease-in-out infinite 1.2s }
+    }
+    .cur { animation: blink 1.05s steps(1) infinite }
+    .dot { animation: pulse 2.1s ease-in-out infinite }
+    .rune { animation: runeGlow 3.8s ease-in-out infinite }
+  </style>
+
+  <!-- Base Stone & Shadow Canvas -->
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="url(#brick)"/>
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="url(#vig)"/>
+
+  <!-- Local-First Constellation Nodes (Left & Right Alcoves) -->
+  <g stroke="#3b4c6b" stroke-width="0.7" opacity="0.38">
+    <line x1="126" y1="62" x2="162" y2="82"/><line x1="162" y1="82" x2="144" y2="122"/>
+    <line x1="734" y1="62" x2="698" y2="82"/><line x1="698" y1="82" x2="716" y2="122"/>
+  </g>
+  <g fill="#63b3ed" opacity="0.5">
+    <circle cx="126" cy="62" r="2"/><circle cx="162" cy="82" r="2.4"/><circle cx="144" cy="122" r="1.8"/>
+    <circle cx="734" cy="62" r="2"/><circle cx="698" cy="82" r="2.4"/><circle cx="716" cy="122" r="1.8"/>
+  </g>
+
+  <!-- Vaulted Sanctum Arch & Rotating Arcane Astrolabe -->
+  <path d="M 168 328 L 168 122 Q 168 32 430 24 Q 692 32 692 122 L 692 328" fill="#0a0e17" fill-opacity="0.68" stroke="#283248" stroke-width="1.3"/>
+  <g class="astro1" opacity="0.18">
+    <circle cx="430" cy="145" r="136" fill="none" stroke="#f0c75e" stroke-width="1" stroke-dasharray="3 9"/>
+    <circle cx="430" cy="145" r="118" fill="none" stroke="#63b3ed" stroke-width="0.7" stroke-dasharray="14 8"/>
+  </g>
+  <g class="astro2" opacity="0.14">
+    <rect x="346" y="61" width="168" height="168" fill="none" stroke="#f0c75e" stroke-width="0.7" transform="rotate(45 430 145)"/>
+    <rect x="346" y="61" width="168" height="168" fill="none" stroke="#f0c75e" stroke-width="0.7"/>
+  </g>
+
+  <!-- Keystone with Glowing Hebrew Alef -->
+  <circle cx="430" cy="30" r="32" fill="url(#keystone-glow)" class="rune"/>
+  <path d="M 414 14 L 446 14 L 439 46 L 421 46 Z" fill="#131a29" stroke="#c9a227" stroke-width="1.1" stroke-opacity="0.7"/>
+  <text x="430" y="38" text-anchor="middle" font-family="'Times New Roman', 'Arial Hebrew', serif" font-size="21" font-weight="700" fill="#f0c75e" class="rune">א</text>
+
+  <!-- Ornate Outer & Inner Gold Borders -->
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="none" stroke="url(#bd)" stroke-width="2"/>
+  <rect x="9" y="9" width="842" height="312" rx="10" fill="none" stroke="#c9a227" stroke-width="0.8" stroke-opacity="0.42"/>
+  <g stroke="#e8be5a" stroke-width="1.6" fill="none" opacity="0.88">
+    <path d="M 17 33 L 17 17 L 33 17"/><path d="M 843 33 L 843 17 L 827 17"/>
+    <path d="M 17 297 L 17 313 L 33 313"/><path d="M 843 297 L 843 313 L 827 313"/>
+  </g>
+
+  <!-- Twin Sanctum Braziers -->
+  
+  <g>
+    <circle cx="66" cy="116" r="105" fill="url(#torch)" class="halo" style="transform-origin:66px 116px;animation-delay:0s"/>
+    <!-- Iron Chain & Sconce -->
+    <line x1="66" y1="18" x2="66" y2="74" stroke="#252d3d" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.55"/>
+    <rect x="58" y="132" width="16" height="5" rx="1.5" fill="#4a5568"/>
+    <polygon points="60,137 72,137 69.5,178 62.5,178" fill="#252e3f" stroke="#4a5568" stroke-width="0.9"/>
+    <rect x="55" y="127" width="22" height="5.5" rx="2" fill="#718096"/>
+    <path d="M53 127 Q66 134 79 127" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.7"/>
+    <!-- Multi-layered Flame -->
+    <g class="fl1" style="transform-origin:66px 128px">
+      <path d="M66 80 C77 98,83 112,76 127 C71 131,61 131,56 127 C49 112,55 98,66 80 Z" fill="url(#flame)"/>
+      <path d="M66 93 C73 104,75 115,71 125 C68 128,64 128,61 125 C57 115,59 104,66 93 Z" fill="#ffd43b" opacity="0.85"/>
+      <path d="M66 103 C70 111,71 118,69 125 C67 127,65 127,63 125 C61 118,62 111,66 103 Z" fill="#fff9db"/>
+    </g>
+    <circle cx="60" cy="86" r="1.8" fill="#ffd43b" class="em" style="animation-delay:0s"/>
+    <circle cx="73" cy="92" r="1.4" fill="#ff922b" class="em" style="animation-delay:1.1s"/>
+    <circle cx="67" cy="84" r="1.2" fill="#fff3bf" class="em" style="animation-delay:2.0s"/>
+    <circle cx="63" cy="94" r="1.0" fill="#ff6b35" class="em" style="animation-delay:2.6s"/>
+  </g>
+  
+  <g>
+    <circle cx="794" cy="116" r="105" fill="url(#torch)" class="halo" style="transform-origin:794px 116px;animation-delay:.4s"/>
+    <!-- Iron Chain & Sconce -->
+    <line x1="794" y1="18" x2="794" y2="74" stroke="#252d3d" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.55"/>
+    <rect x="786" y="132" width="16" height="5" rx="1.5" fill="#4a5568"/>
+    <polygon points="788,137 800,137 797.5,178 790.5,178" fill="#252e3f" stroke="#4a5568" stroke-width="0.9"/>
+    <rect x="783" y="127" width="22" height="5.5" rx="2" fill="#718096"/>
+    <path d="M781 127 Q794 134 807 127" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.7"/>
+    <!-- Multi-layered Flame -->
+    <g class="fl2" style="transform-origin:794px 128px">
+      <path d="M794 80 C805 98,811 112,804 127 C799 131,789 131,784 127 C777 112,783 98,794 80 Z" fill="url(#flame)"/>
+      <path d="M794 93 C801 104,803 115,799 125 C796 128,792 128,789 125 C785 115,787 104,794 93 Z" fill="#ffd43b" opacity="0.85"/>
+      <path d="M794 103 C798 111,799 118,797 125 C795 127,793 127,791 125 C789 118,790 111,794 103 Z" fill="#fff9db"/>
+    </g>
+    <circle cx="788" cy="86" r="1.8" fill="#ffd43b" class="em" style="animation-delay:.4s"/>
+    <circle cx="801" cy="92" r="1.4" fill="#ff922b" class="em" style="animation-delay:1.1s"/>
+    <circle cx="795" cy="84" r="1.2" fill="#fff3bf" class="em" style="animation-delay:2.0s"/>
+    <circle cx="791" cy="94" r="1.0" fill="#ff6b35" class="em" style="animation-delay:2.6s"/>
+  </g>
+
+  <!-- Eyebrow Origin Line -->
+  <text x="430" y="73" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#c7a559">
+    ✦  LONGUEUIL, QUEBEC  ·  CS @ CÉGEP ÉDOUARD-MONTPETIT  ✦
+  </text>
+
+  <!-- Main Engraved Title + Specular Sweep -->
+  <text x="430" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" letter-spacing="4.2" fill="url(#gold)" filter="url(#glow)">SAMUEL · ROSENGARTEN</text>
+  <g clip-path="url(#title-clip)">
+    <g transform="skewX(-20)"><rect class="sweep" x="-160" y="80" width="130" height="62" fill="url(#sheen)"/></g>
+  </g>
+
+  <!-- Tempered-Steel & Burnished-Gold Filigree Divider -->
+  <g opacity="0.9">
+    <line x1="215" y1="144" x2="404" y2="144" stroke="url(#tempered)" stroke-width="1.2" stroke-opacity="0.75"/>
+    <polygon points="414,144 418,141 422,144 418,147" fill="#63b3ed" opacity="0.85"/>
+    <polygon points="430,138 437,144 430,150 423,144" fill="#f0c75e"/>
+    <polygon points="438,144 442,141 446,144 442,147" fill="#e87a3d" opacity="0.85"/>
+    <line x1="456" y1="144" x2="645" y2="144" stroke="url(#tempered)" stroke-width="1.2" stroke-opacity="0.75"/>
+  </g>
+
+  <!-- Rotating Chronicle Taglines -->
+  <text class="tl tl0" x="430" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#d8dee9">Shipped <tspan fill="#f0c75e" font-weight="700">Alef Delve</tspan> on the App Store  ·  Founder of <tspan fill="#63b3ed" font-weight="700">Synapse OS</tspan></text><text class="tl tl1" x="430" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#d8dee9">Engineering <tspan fill="#f0c75e" font-weight="700">local-first software</tspan>: SQLite, <tspan fill="#63b3ed" font-weight="700">Rust + Tauri</tspan>, Flutter &amp; React</text><text class="tl tl2" x="430" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#d8dee9">Sovereign craft: <tspan fill="#f0c75e" font-weight="700">offline-resilient</tspan>, accessible &amp; <tspan fill="#63b3ed" font-weight="700">zero-telemetry</tspan> by design</text>
+
+  <!-- Live Class & Domain Strip -->
+  <text x="430" y="203" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#8b949e">
+    <tspan fill="#f0c75e" font-weight="700">[ LVL 15 FORGEMASTER ]</tspan>
+    <tspan>  ·  LOCAL-FIRST SYSTEMS  ·  FULL-STACK  ·  iOS &amp; DESKTOP</tspan>
+  </text>
+
+  <!-- RPG HUD Command & Recruitment Console -->
+  <g transform="translate(95, 222)">
+    <rect width="670" height="82" rx="10" fill="#070a10" fill-opacity="0.94" stroke="#c9a227" stroke-width="1.3" stroke-opacity="0.78"/>
+    <rect x="4" y="4" width="662" height="74" rx="7" fill="none" stroke="#c9a227" stroke-width="0.5" stroke-opacity="0.25"/>
+    <!-- Console Chrome Header -->
+    <line x1="6" y1="23" x2="664" y2="23" stroke="#1e2738" stroke-width="1"/>
+    <circle cx="18" cy="13.5" r="3" fill="#e87a3d" opacity="0.8"/>
+    <circle cx="28" cy="13.5" r="3" fill="#f0c75e" opacity="0.8"/>
+    <circle cx="38" cy="13.5" r="3" fill="#2ecc71" opacity="0.8"/>
+    <text x="52" y="17" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#8b949e">QUEST_BOARD.SH — PARTY RECRUITMENT</text>
+    <text x="652" y="17" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5b6472">45.53°N · 73.51°W · FR / EN</text>
+
+    <!-- Main Quest Prompt -->
+    <circle cx="24" cy="43" r="8" fill="#2ecc71" fill-opacity="0.18"/>
+    <circle cx="24" cy="43" r="4.2" fill="#2ecc71" class="dot"/>
+    <text x="42" y="47" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#e6edf3">
+      <tspan fill="#f0c75e" font-weight="700">QUEST OPEN</tspan><tspan fill="#5b6472" dx="7">›</tspan><tspan dx="7" font-weight="600">Software Developer Internship · Starting March 2027</tspan>
+    </text>
+    <rect x="495" y="35.5" width="7" height="14" rx="1" fill="#f0c75e" class="cur"/>
+
+    <!-- Micro Telemetry Footer inside Console -->
+    <line x1="16" y1="60" x2="654" y2="60" stroke="#182030" stroke-width="0.8"/>
+    <text x="20" y="72.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#8b949e">
+      <tspan fill="#f0c75e">⚡</tspan> TS · React · Rust · Flutter · SQL
+    </text>
+    <text x="335" y="72.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#8b949e">
+      <tspan fill="#63b3ed">◈</tspan> Greater Montreal · Hybrid · Remote
+    </text>
+    <text x="650" y="72.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#7ee2a8">
+      ● AVAILABLE MAR 2027
+    </text>
+  </g>
+</svg>

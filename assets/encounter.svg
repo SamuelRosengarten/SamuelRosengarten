@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 214" width="860" height="214" role="img" aria-label="Boss Encounter: Samuel vs. The Shade of Cloud Bloat and Forgetting. Choose an action below in the README!">
+  
+  <defs>
+    <linearGradient id="en-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="55%" stop-color="#0d121c"/>
+      <stop offset="100%" stop-color="#131a28"/>
+    </linearGradient>
+    <linearGradient id="en-bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b6914"/>
+      <stop offset="50%" stop-color="#b47cff"/>
+      <stop offset="100%" stop-color="#6e5214"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="212" rx="14" fill="url(#en-bg)" stroke="url(#en-bd)" stroke-width="1.7"/>
+  <rect x="8" y="8" width="844" height="198" rx="10" fill="none" stroke="#c9a227" stroke-width="0.6" stroke-opacity="0.32"/>
+  <g stroke="#b47cff" stroke-width="1.4" fill="none" opacity="0.82">
+    <path d="M 15 29 L 15 15 L 29 15"/>
+    <path d="M 845 29 L 845 15 L 831 15"/>
+    <path d="M 15 185 L 15 199 L 29 199"/>
+    <path d="M 845 185 L 845 199 L 831 199"/>
+  </g>
+  <g fill="#b47cff" opacity="0.75">
+    <polygon points="21,21 23.5,18.5 26,21 23.5,23.5"/>
+    <polygon points="834,21 836.5,18.5 839,21 836.5,23.5"/>
+    <polygon points="21,193 23.5,190.5 26,193 23.5,195.5"/>
+    <polygon points="834,193 836.5,190.5 839,193 836.5,195.5"/>
+  </g>
+  <defs>
+    <radialGradient id="boss-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#e11d48" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0c75e" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#f0c75e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes hoverHero { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+    @keyframes hoverBoss { 0%,100% { transform: translateY(0) scale(1) } 50% { transform: translateY(-7px) scale(1.03) } }
+    @keyframes promptPulse { 0%,100% { opacity: 1 } 50% { opacity: 0.45 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-sp { animation: hoverHero 2.8s ease-in-out infinite }
+      .boss-sp { transform-origin: 580px 125px; animation: hoverBoss 3.1s ease-in-out infinite }
+      .cta-p { animation: promptPulse 1.9s ease-in-out infinite }
+    }
+  </style>
+
+  
+  <g transform="translate(28,22)">
+    <circle cx="6" cy="7" r="6" fill="#b47cff" fill-opacity="0.22"><animate attributeName="r" values="4;8;4" dur="2.2s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.35;0.06;0.35" dur="2.2s" repeatCount="indefinite"/></circle>
+    <polygon points="6,1 12,7 6,13 0,7" fill="#b47cff"/>
+    <text x="20" y="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2.2" fill="#f0c75e">DUNGEON ENCOUNTER · TURN 1</text>
+    <text x="804" y="11.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5b6472">INTERACTIVE — PICK A MOVE BELOW</text>
+    <line x1="0" y1="21" x2="804" y2="21" stroke="#c9a227" stroke-width="0.8" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- LEFT: HERO HUD & ARTIFICER RELICS -->
+  <g transform="translate(36, 66)">
+    <rect width="234" height="78" rx="8" fill="#090d16" stroke="#c9a227" stroke-width="1.1"/>
+    <text x="14" y="21" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#f0c75e">SAMUEL</text>
+    <text x="220" y="21" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#8b949e">LVL 15</text>
+    <text x="14" y="39" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#8b949e">HP</text>
+    <rect x="34" y="32" width="186" height="7" rx="3.5" fill="#172030"/>
+    <rect x="34" y="32" width="186" height="7" rx="3.5" fill="#2ecc71"/>
+    <text x="14" y="56" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#8b949e">MP</text>
+    <rect x="34" y="49" width="186" height="7" rx="3.5" fill="#172030"/>
+    <rect x="34" y="49" width="186" height="7" rx="3.5" fill="#63b3ed"/>
+    <text x="14" y="70" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#7ee2a8">BUFFS: OFFLINE WARD · RUST SHIELD</text>
+  </g>
+
+  <!-- Hero Floating Grimoire & Shield Sprite -->
+  <g class="hero-sp">
+    <circle cx="318" cy="112" r="36" fill="url(#hero-aura)"/>
+    <polygon points="318,82 340,94 336,124 318,136 300,124 296,94" fill="#131c2e" stroke="#f0c75e" stroke-width="1.8"/>
+    <text x="318" y="117" text-anchor="middle" font-family="'Times New Roman', 'Arial Hebrew', serif" font-size="24" font-weight="700" fill="#fff0b8">א</text>
+  </g>
+
+  <!-- CENTER CLASH -->
+  <g transform="translate(430, 112)">
+    <polygon points="0,-18 18,0 0,18 -18,0" fill="#121726" stroke="#c9a227" stroke-width="1.2"/>
+    <text y="4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-weight="700" fill="#f0c75e">VS</text>
+  </g>
+
+  <!-- Boss Floating Shade Specter -->
+  <g class="boss-sp">
+    <circle cx="542" cy="112" r="42" fill="url(#boss-aura)"/>
+    <path d="M542 74 C564 74, 574 92, 570 116 C568 128, 576 138, 566 144 C558 138, 552 146, 542 140 C532 146, 526 138, 518 144 C508 138, 516 128, 514 116 C510 92, 520 74, 542 74 Z" fill="#170f29" stroke="#b47cff" stroke-width="1.6"/>
+    <!-- Glowing Demon Eyes -->
+    <ellipse cx="533" cy="103" rx="4.5" ry="2.6" fill="#f43f5e"/>
+    <ellipse cx="551" cy="103" rx="4.5" ry="2.6" fill="#f43f5e"/>
+  </g>
+
+  <!-- RIGHT: BOSS HUD -->
+  <g transform="translate(590, 66)">
+    <rect width="234" height="78" rx="8" fill="#120b1d" stroke="#8a3ffc" stroke-width="1.1"/>
+    <text x="14" y="21" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#e4ccff">SHADE OF BLOAT</text>
+    <text x="220" y="21" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" fill="#f43f5e">BOSS</text>
+    <text x="14" y="39" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#8b949e">HP</text>
+    <rect x="34" y="32" width="186" height="7" rx="3.5" fill="#1f1630"/>
+    <rect x="34" y="32" width="186" height="7" rx="3.5" fill="#e11d48"/>
+    <text x="14" y="55" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#d8b4fe">TRAITS: CLOUD LOCK-IN · TRACKERS</text>
+    <text x="14" y="70" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#f0c75e">WEAK TO: LOCAL-FIRST CRAFT</text>
+  </g>
+
+  <!-- Bottom Action Prompt -->
+  <rect x="190" y="166" width="480" height="26" rx="13" fill="#090c14" stroke="#c9a227" stroke-width="1"/>
+  <text x="430" y="182.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#f0c75e" class="cta-p">
+    ▼  SELECT YOUR COMBAT ACTION BELOW TO STRIKE  ▼
+  </text>
+</svg>
