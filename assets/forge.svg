@@ -35,7 +35,7 @@
     
     <polygon points="6,1 12,7 6,13 0,7" fill="#e87a3d"/>
     <text x="20" y="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2.2" fill="#f0c75e">THE FORGE · WEEKLY OUTPUT &amp; 26-WEEK EMBER HEATMAP</text>
-    <text x="804" y="11.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5b6472">UPDATED 2026-12-18 05:24 UTC</text>
+    <text x="804" y="11.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5b6472">UPDATED 2026-12-18 12:46 UTC</text>
     <line x1="0" y1="21" x2="804" y2="21" stroke="#c9a227" stroke-width="0.8" stroke-opacity="0.35"/>
   </g>
 
