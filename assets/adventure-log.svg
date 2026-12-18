@@ -41,7 +41,7 @@
     <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#4fd1a5">PUSH</text>
     <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Portfolio</text>
     <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merge pull request #20 from SamuelRosengarten/main</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">20h ago</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
   </g>
   <g transform="translate(28,101)">
     <rect width="804" height="29" rx="6" fill="#0d1320" stroke="#1e283a" stroke-width="0.8"/>
@@ -57,7 +57,7 @@
     <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#4fd1a5">PUSH</text>
     <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Portfolio</text>
     <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Shade the characters and the scene on the GPU, and cut the frame ti…</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">22h ago</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
   </g>
   <g transform="translate(28,171)">
     <rect width="804" height="29" rx="6" fill="#0d1320" stroke="#1e283a" stroke-width="0.8"/>
@@ -65,7 +65,7 @@
     <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#63b3ed">PR</text>
     <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Portfolio</text>
     <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merged PR #20: Make the game the whole page, carry level-ups throug…</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">20h ago</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
   </g>
   <g transform="translate(28,206)">
     <rect width="804" height="29" rx="6" fill="#111827" stroke="#1e283a" stroke-width="0.8"/>
