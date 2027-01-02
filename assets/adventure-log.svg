@@ -37,42 +37,42 @@
   
   <g transform="translate(28,66)">
     <rect width="804" height="29" rx="6" fill="#111827" stroke="#1e283a" stroke-width="0.8"/>
+    <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#4fd1a5" stroke-width="0.9"/>
+    <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#4fd1a5">PUSH</text>
+    <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Gravetoll</text>
+    <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merge pull request #2 from SamuelRosengarten/release/demo-0.2</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
+  </g>
+  <g transform="translate(28,101)">
+    <rect width="804" height="29" rx="6" fill="#0d1320" stroke="#1e283a" stroke-width="0.8"/>
+    <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#4fd1a5" stroke-width="0.9"/>
+    <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#4fd1a5">PUSH</text>
+    <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Gravetoll</text>
+    <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merge pull request #3 from SamuelRosengarten/dev</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
+  </g>
+  <g transform="translate(28,136)">
+    <rect width="804" height="29" rx="6" fill="#111827" stroke="#1e283a" stroke-width="0.8"/>
+    <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#4fd1a5" stroke-width="0.9"/>
+    <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#4fd1a5">PUSH</text>
+    <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Gravetoll</text>
+    <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merge pull request #1 from SamuelRosengarten/release/demo-0.1</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
+  </g>
+  <g transform="translate(28,171)">
+    <rect width="804" height="29" rx="6" fill="#0d1320" stroke="#1e283a" stroke-width="0.8"/>
     <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#ff9f43" stroke-width="0.9"/>
     <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#ff9f43">SHIP</text>
     <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Gravetoll</text>
     <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Released v0.9-demo</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">4m ago</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">7h ago</text>
   </g>
-  <g transform="translate(28,101)">
-    <rect width="804" height="29" rx="6" fill="#0d1320" stroke="#1e283a" stroke-width="0.8"/>
+  <g transform="translate(28,206)">
+    <rect width="804" height="29" rx="6" fill="#111827" stroke="#1e283a" stroke-width="0.8"/>
     <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#63b3ed" stroke-width="0.9"/>
     <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#63b3ed">PR</text>
     <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Gravetoll</text>
     <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merged PR #9: Publish demo-0.9</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">12m ago</text>
-  </g>
-  <g transform="translate(28,136)">
-    <rect width="804" height="29" rx="6" fill="#111827" stroke="#1e283a" stroke-width="0.8"/>
-    <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#63b3ed" stroke-width="0.9"/>
-    <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#63b3ed">PR</text>
-    <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Gravetoll</text>
-    <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merged PR #8: Build 0.9: the round land, eight classes, and the nam…</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">12m ago</text>
-  </g>
-  <g transform="translate(28,171)">
-    <rect width="804" height="29" rx="6" fill="#0d1320" stroke="#1e283a" stroke-width="0.8"/>
-    <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#4fd1a5" stroke-width="0.9"/>
-    <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#4fd1a5">PUSH</text>
-    <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Portfolio</text>
-    <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merge pull request #23 from SamuelRosengarten/claude/pixel-dungeon</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
-  </g>
-  <g transform="translate(28,206)">
-    <rect width="804" height="29" rx="6" fill="#111827" stroke="#1e283a" stroke-width="0.8"/>
-    <rect x="8" y="5.5" width="54" height="18" rx="4" fill="#090c12" stroke="#4fd1a5" stroke-width="0.9"/>
-    <text x="35" y="18" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#4fd1a5">PUSH</text>
-    <text x="74" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#f0c75e">Portfolio</text>
-    <text x="262" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.4" fill="#d8dee9">Merge pull request #24 from SamuelRosengarten/dev</text>
-    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">1d ago</text>
+    <text x="792" y="18.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#5b6472">7h ago</text>
   </g>
 </svg>
